@@ -421,6 +421,10 @@ a:focus-visible {
   height: 250px;
 }
 
+.catalog-specimen iframe[title="Marketing titles"] {
+  height: 470px;
+}
+
 .catalog-specimen iframe[title="Body typography"],
 .catalog-specimen iframe[title="Instrument typography"] {
   height: 230px;
@@ -619,6 +623,10 @@ a:focus-visible {
 
   .catalog-specimen iframe[title="UI type weights"] {
     height: 360px;
+  }
+
+  .catalog-specimen iframe[title="Marketing titles"] {
+    height: 700px;
   }
 
   .catalog-paths a,

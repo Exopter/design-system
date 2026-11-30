@@ -680,6 +680,13 @@
       "annotation": "font"
     },
     {
+      "name": "--font-family-marketing-title",
+      "value": "\"Exopter\", var(--font-family-display)",
+      "kind": "font",
+      "definedIn": "tokens/aliases.css",
+      "annotation": "font"
+    },
+    {
       "name": "--font-ui",
       "value": "var(--font-family-ui)",
       "kind": "font",
@@ -700,6 +707,12 @@
     {
       "name": "--font-data",
       "value": "var(--font-family-mono)",
+      "kind": "font",
+      "definedIn": "tokens/aliases.css"
+    },
+    {
+      "name": "--font-marketing-title",
+      "value": "var(--font-family-marketing-title)",
       "kind": "font",
       "definedIn": "tokens/aliases.css"
     },
@@ -1804,6 +1817,16 @@
       "files": [
         "fonts/Aptos-Mono-Bold-Italic.ttf"
       ]
+    },
+    {
+      "family": "Exopter",
+      "weight": "400",
+      "style": "normal",
+      "cssPath": "tokens/fonts.css",
+      "files": [
+        "fonts/Exopter.woff2",
+        "fonts/Exopter.ttf"
+      ]
     }
   ],
   "brandFonts": [
@@ -1819,6 +1842,11 @@
     },
     {
       "family": "Aptos Mono",
+      "status": "ok",
+      "path": "tokens/fonts.css"
+    },
+    {
+      "family": "Exopter",
       "status": "ok",
       "path": "tokens/fonts.css"
     }
@@ -2016,8 +2044,10 @@
       "--font-data",
       "--font-display",
       "--font-family-display",
+      "--font-family-marketing-title",
       "--font-family-mono",
       "--font-family-ui",
+      "--font-marketing-title",
       "--font-mono",
       "--font-ui",
       "--fs-body",
@@ -2227,8 +2257,10 @@
       "--font-data": "font",
       "--font-display": "font",
       "--font-family-display": "font",
+      "--font-family-marketing-title": "font",
       "--font-family-mono": "font",
       "--font-family-ui": "font",
+      "--font-marketing-title": "font",
       "--font-mono": "font",
       "--font-ui": "font",
       "--fs-body": "spacing",
@@ -2306,7 +2338,8 @@
     "fontFamilies": [
       "Aptos",
       "Aptos Display",
-      "Aptos Mono"
+      "Aptos Mono",
+      "Exopter"
     ]
   }
 }

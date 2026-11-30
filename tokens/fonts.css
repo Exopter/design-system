@@ -1,6 +1,7 @@
 /* Exopter webfonts.
    Aptos is the product UI family, Aptos Display is reserved for large brand type,
-   and Aptos Mono is used for instrument data. Inter remains a local-system fallback;
+   and Aptos Mono is used for instrument data. Exopter is the wordmark face,
+   reserved for marketing titles. Inter remains a local-system fallback;
    this stylesheet does not make external font requests. */
 
 /* ---- Aptos (brand sans) — self-hosted ---- */
@@ -166,5 +167,15 @@
        url("../fonts/Aptos-Mono-Bold-Italic.ttf") format("truetype");
   font-weight: 700;
   font-style: italic;
+  font-display: swap;
+}
+
+/* ---- Exopter (marketing titles only), built by scripts/build-exopter-font.py ---- */
+@font-face {
+  font-family: "Exopter";
+  src: url("../fonts/Exopter.woff2") format("woff2"),
+       url("../fonts/Exopter.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
   font-display: swap;
 }

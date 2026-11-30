@@ -1,0 +1,40 @@
+<!-- @dsCard group="Type" viewport="1100x470" name="Marketing titles" subtitle="Exopter, the wordmark face, reserved for marketing titles" -->
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css?v=4">
+<style>
+  html,body{height:100%}
+  body{box-sizing:border-box;margin:0;background:var(--surface-app);padding:var(--sp-6);color:var(--text-strong);font-family:var(--font-ui)}
+  .layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);grid-template-rows:1fr auto;gap:var(--sp-3);min-height:100%}
+  .panel{min-width:0;border:1px solid var(--border-rule);border-radius:var(--radius);padding:var(--sp-5)}
+  .hero{display:flex;flex-direction:column;justify-content:space-between;gap:var(--sp-5);background:var(--surface-app);color:var(--text-strong)}
+  .rules{background:var(--surface-card)}
+  .label{color:var(--text-muted);font-family:var(--font-family-mono);font-size:var(--fs-xs);letter-spacing:var(--ls-label);text-transform:uppercase}
+  .title{margin:0;font-family:var(--font-marketing-title);font-size:clamp(28px,3.9vw,42px);font-weight:400;line-height:1.08}
+  .lead{margin:var(--sp-3) 0 0;max-width:44ch;color:var(--text-body);font-size:var(--fs-body);line-height:var(--lh-normal)}
+  dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--sp-3) var(--sp-4);margin:0}
+  dt{padding-top:2px}
+  dd{margin:0;font-size:var(--fs-text);line-height:var(--lh-snug)}
+  .glyphs{grid-column:1/-1;background:var(--surface-card);font-family:var(--font-marketing-title);font-size:20px;line-height:1.5;overflow-wrap:anywhere}
+  @media(max-width:700px){body{padding:var(--sp-4)}.layout{grid-template-columns:1fr;grid-template-rows:1fr auto auto}.panel{padding:var(--sp-4)}.glyphs{font-size:16px}}
+</style></head>
+<body>
+  <div class="layout">
+    <section class="panel hero" data-surface="carbon">
+      <span class="label">Marketing title · --font-marketing-title</span>
+      <div>
+        <h1 class="title">Every flight,<br>measured.</h1>
+        <p class="lead">Supporting copy stays in Aptos. One Exopter title per page carries the brand.</p>
+      </div>
+    </section>
+    <section class="panel rules">
+      <dl>
+        <dt class="label">Use</dt><dd>Marketing titles: landing heroes, campaign headlines, launch visuals.</dd>
+        <dt class="label">Never</dt><dd>Product screens, in-app headings, body text, labels or data.</dd>
+        <dt class="label">Case</dt><dd>Capitals only. Lowercase input renders as capitals.</dd>
+        <dt class="label">Size</dt><dd>28 px and above, so the slots of the E stay open.</dd>
+      </dl>
+    </section>
+    <section class="panel glyphs" aria-label="Exopter character set sample">ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789 ÀÉÈÊÇŒ &amp;?!</section>
+  </div>
+</body></html>
