@@ -242,6 +242,24 @@
       "definedIn": "tokens/exopter-tokens.css"
     },
     {
+      "name": "--ex-alert-advisory",
+      "value": "var(--ex-sky-500)",
+      "kind": "color",
+      "definedIn": "tokens/exopter-tokens.css"
+    },
+    {
+      "name": "--ex-alert-caution",
+      "value": "var(--ex-amber-500)",
+      "kind": "color",
+      "definedIn": "tokens/exopter-tokens.css"
+    },
+    {
+      "name": "--ex-alert-warning",
+      "value": "var(--ex-red-600)",
+      "kind": "color",
+      "definedIn": "tokens/exopter-tokens.css"
+    },
+    {
       "name": "--ex-nominal-500",
       "value": "#1fb84f",
       "kind": "color",
@@ -1939,6 +1957,9 @@
       "--dur-slow",
       "--ease-in-out",
       "--ease-out",
+      "--ex-alert-advisory",
+      "--ex-alert-caution",
+      "--ex-alert-warning",
       "--ex-amber-100",
       "--ex-amber-500",
       "--ex-analysis-scene-expanded-height",
@@ -2152,6 +2173,9 @@
       "--dur-slow": "other",
       "--ease-in-out": "other",
       "--ease-out": "other",
+      "--ex-alert-advisory": "color",
+      "--ex-alert-caution": "color",
+      "--ex-alert-warning": "color",
       "--ex-amber-100": "color",
       "--ex-amber-500": "color",
       "--ex-analysis-scene-expanded-height": "spacing",

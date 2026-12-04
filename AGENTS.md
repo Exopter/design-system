@@ -40,10 +40,10 @@ every token, component, specimen and product screen.
 | Colour | Meaning | Use for |
 | --- | --- | --- |
 | Red | Warning | Fault, failure, inoperative, action required now |
-| Amber or yellow | Caution | Marginal condition, recheck, delay, degraded link |
+| Orange | Caution | Marginal condition, recheck, delay, degraded link |
 | Green | Nominal | In tolerance, ready, function activated: live session, active recorder |
 | White or neutral (khaki, graphite) | No right or wrong implication | Selection, transitory states such as processing, unknown |
-| Blue or cyan | Advisory | Information only; never the preferred status colour |
+| Blue | Advisory | Information only; never the preferred status colour |
 
 - Reserve red for warnings. Never use it for a nominal state, an activity
   indicator or decoration. Keep non-alerting uses of red and amber limited.
