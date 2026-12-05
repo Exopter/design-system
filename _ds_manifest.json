@@ -1285,6 +1285,64 @@
       "annotation": "color"
     },
     {
+      "name": "--display-background",
+      "value": "#000000",
+      "kind": "color",
+      "definedIn": "tokens/aliases.css"
+    },
+    {
+      "name": "--display-surface",
+      "value": "#030709",
+      "kind": "color",
+      "definedIn": "tokens/aliases.css"
+    },
+    {
+      "name": "--display-secondary",
+      "value": "#6dc73c",
+      "kind": "color",
+      "definedIn": "tokens/aliases.css"
+    },
+    {
+      "name": "--display-unavailable",
+      "value": "var(--ex-instrument-muted)",
+      "kind": "color",
+      "definedIn": "tokens/aliases.css",
+      "annotation": "color"
+    },
+    {
+      "name": "--display-rule",
+      "value": "var(--ex-carbon-700)",
+      "kind": "color",
+      "definedIn": "tokens/aliases.css",
+      "annotation": "color"
+    },
+    {
+      "name": "--display-horizon-sky",
+      "value": "#041119",
+      "kind": "color",
+      "definedIn": "tokens/aliases.css"
+    },
+    {
+      "name": "--display-horizon-ground",
+      "value": "#050a0c",
+      "kind": "color",
+      "definedIn": "tokens/aliases.css"
+    },
+    {
+      "name": "--display-horizon-line",
+      "value": "var(--ex-instrument-line)",
+      "kind": "color",
+      "definedIn": "tokens/aliases.css",
+      "annotation": "color"
+    },
+    {
+      "name": "--display-brand",
+      "value": "var(--ex-white)",
+      "kind": "color",
+      "definedIn": "tokens/aliases.css",
+      "annotation": "color"
+    },
+    {
       "name": "--surface-selected",
       "value": "rgba(98, 102, 74, 0.08)",
       "kind": "color",
@@ -1959,7 +2017,16 @@
       "--control-primary",
       "--control-primary-hover",
       "--control-primary-text",
+      "--display-background",
+      "--display-brand",
       "--display-foreground",
+      "--display-horizon-ground",
+      "--display-horizon-line",
+      "--display-horizon-sky",
+      "--display-rule",
+      "--display-secondary",
+      "--display-surface",
+      "--display-unavailable",
       "--dur",
       "--dur-fast",
       "--dur-slow",
@@ -2176,7 +2243,16 @@
       "--control-primary": "other",
       "--control-primary-hover": "other",
       "--control-primary-text": "other",
+      "--display-background": "color",
+      "--display-brand": "color",
       "--display-foreground": "color",
+      "--display-horizon-ground": "color",
+      "--display-horizon-line": "color",
+      "--display-horizon-sky": "color",
+      "--display-rule": "color",
+      "--display-secondary": "color",
+      "--display-surface": "color",
+      "--display-unavailable": "color",
       "--dur": "other",
       "--dur-fast": "other",
       "--dur-slow": "other",
