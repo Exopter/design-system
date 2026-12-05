@@ -76,7 +76,7 @@ The [Flight Club membership specimen](ui_kits/flightclub/README.md) is an isolat
 
 ## Windows Compose Watch
 
-The [workspace Windows development workflow](../../guidelines/windows-development.md) keeps this checkout in
+The [workspace Windows development workflow](../../skills/windows-development.md) keeps this checkout in
 Windows and runs compatible development tools in Linux. Start from this project root:
 
 ```powershell
