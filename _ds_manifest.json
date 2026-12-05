@@ -1278,6 +1278,13 @@
       "annotation": "color"
     },
     {
+      "name": "--display-foreground",
+      "value": "var(--ex-hud-green)",
+      "kind": "color",
+      "definedIn": "tokens/aliases.css",
+      "annotation": "color"
+    },
+    {
       "name": "--surface-selected",
       "value": "rgba(98, 102, 74, 0.08)",
       "kind": "color",
@@ -1952,6 +1959,7 @@
       "--control-primary",
       "--control-primary-hover",
       "--control-primary-text",
+      "--display-foreground",
       "--dur",
       "--dur-fast",
       "--dur-slow",
@@ -2168,6 +2176,7 @@
       "--control-primary": "other",
       "--control-primary-hover": "other",
       "--control-primary-text": "other",
+      "--display-foreground": "color",
       "--dur": "other",
       "--dur-fast": "other",
       "--dur-slow": "other",
