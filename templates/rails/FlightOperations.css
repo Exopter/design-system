@@ -294,7 +294,7 @@ details[open] > summary > .flight-operation-chevron { transform: rotate(180deg);
 .flight-weather-sky strong { color: var(--text-strong); font-size: var(--fs-text); line-height: 1.3; }
 .flight-weather-sky small { color: var(--text-muted); font-size: var(--fs-caption); }
 /* Fixed columns, so that the same reading lines up from one flight to the next. */
-.flight-weather dl { display: grid; flex: 1 1 100%; grid-template-columns: 7fr 8fr 4fr 4fr; gap: var(--sp-2) var(--sp-3); margin: 0; }
+.flight-weather dl { display: grid; flex: 1 1 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-2) var(--sp-3); margin: 0; }
 .flight-weather dt { color: var(--text-muted); font-size: var(--fs-caption); }
 .flight-weather dd {
   display: flex;
@@ -306,7 +306,10 @@ details[open] > summary > .flight-operation-chevron { transform: rotate(180deg);
   font-feature-settings: var(--num-tabular);
   white-space: nowrap;
 }
-@container (max-width: 340px) {
+@container (min-width: 560px) {
+  .flight-weather dl { grid-template-columns: 6fr 7fr 8fr 3fr 3fr; }
+}
+@container (max-width: 420px) {
   .flight-weather dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 .flight-weather abbr { color: var(--text-muted); font-weight: 500; text-decoration: none; }
@@ -540,7 +543,7 @@ details[open] > summary > .flight-operation-chevron { transform: rotate(180deg);
 .campaign-overview #procedures .checklist-approval { flex-wrap: wrap; }
 .campaign-overview #procedures .checklist-reader-link { flex-basis: 10rem; }
 .flight-operation-crew .workspace-form-grid { align-items: end; }
-.flight-operation-crew .exds-browser-autocomplete:first-child { grid-column: 1 / -1; }
+.flight-operation-crew .exds-browser-autocomplete:is(:first-child, :nth-child(4)) { grid-column: 1 / -1; }
 .flight-operation-crew .crew-role { display: flex; align-items: center; gap: var(--sp-1); margin-bottom: var(--sp-1); }
 .flight-operation-crew .workspace-help-trigger { display: grid; place-items: center; width: 24px; height: 24px; color: var(--text-muted); }
 .flight-operation-crew .workspace-help-trigger:is(:hover, :focus-visible) { color: var(--text-strong); }
