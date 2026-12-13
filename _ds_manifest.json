@@ -171,25 +171,25 @@
     },
     {
       "name": "--ex-khaki-600",
-      "value": "#62664a",
+      "value": "#56613a",
       "kind": "color",
       "definedIn": "tokens/exopter-tokens.css"
     },
     {
       "name": "--ex-khaki-700",
-      "value": "#50543b",
+      "value": "#454e2d",
       "kind": "color",
       "definedIn": "tokens/exopter-tokens.css"
     },
     {
       "name": "--ex-khaki-300",
-      "value": "#b5b99a",
+      "value": "#b0bd8a",
       "kind": "color",
       "definedIn": "tokens/exopter-tokens.css"
     },
     {
       "name": "--ex-khaki-200",
-      "value": "#c8ccb0",
+      "value": "#c5d0a3",
       "kind": "color",
       "definedIn": "tokens/exopter-tokens.css"
     },
@@ -461,13 +461,13 @@
     },
     {
       "name": "--ex-state-live-bg",
-      "value": "rgba(98, 102, 74, 0.12)",
+      "value": "rgba(86, 97, 58, 0.12)",
       "kind": "color",
       "definedIn": "tokens/exopter-tokens.css"
     },
     {
       "name": "--ex-state-live-text",
-      "value": "#50543b",
+      "value": "#454e2d",
       "kind": "color",
       "definedIn": "tokens/exopter-tokens.css"
     },
@@ -1344,7 +1344,7 @@
     },
     {
       "name": "--surface-selected",
-      "value": "rgba(98, 102, 74, 0.08)",
+      "value": "rgba(86, 97, 58, 0.08)",
       "kind": "color",
       "definedIn": "tokens/aliases.css"
     },
@@ -1617,7 +1617,7 @@
     },
     {
       "name": "--surface-selected",
-      "value": "rgba(181, 185, 154, 0.10)",
+      "value": "rgba(176, 189, 138, 0.10)",
       "kind": "color",
       "definedIn": "tokens/aliases.css",
       "scope": ".ex-dark,\n[data-surface=\"carbon\"]"
