@@ -28,5 +28,6 @@
   "site.css": "templates/rails/PublicSite.css",
   "flight_club.css": "templates/rails/FlightClub.css",
   "exopter_fonts.css": "templates/rails/Fonts.css",
-  "remote.css": "templates/rails/TunnelRemote.css"
+  "remote.css": "templates/rails/TunnelRemote.css",
+  "flight_operations.css": "templates/rails/FlightOperations.css"
 }
