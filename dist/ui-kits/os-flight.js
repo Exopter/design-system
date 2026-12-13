@@ -676,7 +676,7 @@
     .signal-charts-canvas{width:100%;height:440px;display:block;background:var(--ex-carbon-950)}
     .signal-live-shell{height:100%;min-height:640px;display:flex;flex-direction:column;overflow:hidden}
     .signal-tool-button{height:32px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:0 10px;border:1px solid var(--ex-carbon-700);border-radius:5px;background:var(--ex-carbon-900);color:var(--ex-vapor-50);font:600 10px/1 var(--font-mono);letter-spacing:.04em;text-transform:uppercase;cursor:pointer;white-space:nowrap}
-    .signal-tool-button:hover,.signal-tool-button[aria-pressed=true]{border-color:var(--ex-khaki-300);color:var(--ex-khaki-300);background:rgba(181,185,154,.08)}
+    .signal-tool-button:hover,.signal-tool-button[aria-pressed=true]{border-color:var(--ex-khaki-300);color:var(--ex-khaki-300);background:rgba(176,189,138,.08)}
     .signal-tool-button:focus-visible,.signal-widget-mode:focus-visible,.signal-drag-handle:focus-visible,.signal-choice button:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}
     .signal-tool-button.icon-only{width:34px;padding:0}
     .signal-dashboard{position:relative;flex:1;min-height:0;overflow:hidden;background:var(--ex-carbon-950)}
